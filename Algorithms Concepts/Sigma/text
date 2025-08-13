@@ -1,0 +1,28 @@
+START
+    FUNCTION calculateSum(number)
+        IF number is not a positive integer THEN
+            OUTPUT "Error: Input must be a positive integer."
+            RETURN -1
+        END IF
+        
+        IF number == 1 THEN
+            RETURN 1
+        END IF
+        
+        sum = 0
+        FOR i FROM 1 TO number
+            SET sum = sum + i
+        END FOR
+
+        RETURN sum
+    END FUNCTION
+
+    //MAIN
+    OUTPUT "Enter a positive integer number to calculate the sum from 1 to number:"
+    INPUT number
+
+    sumResult = calculateSum(number)
+    IF sumResult != -1 THEN
+        OUTPUT "The sum of all integers from 1 to " + number + " is: " + sumResult
+    END IF
+END

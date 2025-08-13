@@ -1,0 +1,6 @@
+START
+    Input width
+    Input length
+    Set area to width * length
+    PRINT area
+END

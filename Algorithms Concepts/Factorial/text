@@ -1,0 +1,27 @@
+START
+    FUNCTION calculateFactorial(number)
+        IF number is not an integer OR number < 0 THEN
+            PRINT "Error: Input must be a non-negative integer."
+            RETURN -1
+        END IF
+        
+        IF number == 0 OR number == 1 THEN
+            RETURN 1
+        END IF
+        
+        result = 1
+        FOR i FROM 2 TO number
+            SET result to result * i
+        END FOR
+        RETURN result
+    END FUNCTION
+
+    // MAIN PROGRAM
+    OUTPUT "Enter a non-negative integer to calculate its factorial:"
+    INPUT number
+
+    factorialResult = calculateFactorial(number)
+    IF factorialResult != -1 THEN 
+        OUTPUT "The factorial of " + number + " is: " + factorialResult
+    END IF
+END
